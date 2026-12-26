@@ -2,3 +2,5 @@ data/realwaste/
 .env
 mlflow.db
 mlruns/
+.venv/
+__pycache__/
