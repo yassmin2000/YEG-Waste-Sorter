@@ -1,0 +1,4 @@
+data/realwaste/
+.env
+mlflow.db
+mlruns/
