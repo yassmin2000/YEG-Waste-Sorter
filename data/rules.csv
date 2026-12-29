@@ -1,22 +1,23 @@
-item,cart,note,source_url,checked_on
-worn-out clothing,garbage,https://www.edmonton.ca/programs_services/garbage_waste/curbside-cart-collection,December28
-household goods,garbage,https://www.edmonton.ca/programs_services/garbage_waste/curbside-cart-collection,December28
-diapers,garbage,https://www.edmonton.ca/programs_services/garbage_waste/curbside-cart-collection,December28
-cardboard,recycling,https://www.edmonton.ca/programs_services/garbage_waste/curbside-cart-collection,December28 
-paper,recycling,https://www.edmonton.ca/programs_services/garbage_waste/curbside-cart-collection,December28
-plastic containers,recycling,https://www.edmonton.ca/programs_services/garbage_waste/curbside-cart-collection,December28
-glass bottles and jars,recycling,https://www.edmonton.ca/programs_services/garbage_waste/curbside-cart-collection,December28
-metal food cans,recycling,https://www.edmonton.ca/programs_services/garbage_waste/curbside-cart-collection,December28
-beverage containers,recycling,https://www.edmonton.ca/programs_services/garbage_waste/curbside-cart-collection,December28
-fruit,food scraps,https://www.edmonton.ca/programs_services/garbage_waste/curbside-cart-collection,December28
-vegetable,food scraps,https://www.edmonton.ca/programs_services/garbage_waste/curbside-cart-collection,December28
-spoiled food,food scraps,https://www.edmonton.ca/programs_services/garbage_waste/curbside-cart-collection,December28
-plate scrapings,food scraps,https://www.edmonton.ca/programs_services/garbage_waste/curbside-cart-collection,December28
-greasy pizza boxes
-coffee cups,
- batteries,
-broken glass,
-soft plastic bags,
-clothes,
-paint,
-cooking oil,
+item,cart,2026-12-28,source_url,2026-12-28
+worn-out clothing,garbage,,https://www.edmonton.ca/programs_services/garbage_waste/curbside-cart-collection,2026-12-28
+household goods,garbage,,https://www.edmonton.ca/programs_services/garbage_waste/curbside-cart-collection,2026-12-28
+diapers,garbage,,https://www.edmonton.ca/programs_services/garbage_waste/curbside-cart-collection,2026-12-28
+cardboard,recycling,,https://www.edmonton.ca/programs_services/garbage_waste/curbside-cart-collection,2026-12-28 
+paper,recycling,,https://www.edmonton.ca/programs_services/garbage_waste/curbside-cart-collection,2026-12-28
+plastic containers,recycling,,https://www.edmonton.ca/programs_services/garbage_waste/curbside-cart-collection,2026-12-28
+glass bottles and jars,recycling,,https://www.edmonton.ca/programs_services/garbage_waste/curbside-cart-collection,2026-12-28
+metal food cans,recycling,,https://www.edmonton.ca/programs_services/garbage_waste/curbside-cart-collection,2026-12-28
+beverage containers,recycling,,https://www.edmonton.ca/programs_services/garbage_waste/curbside-cart-collection,2026-12-28
+fruit,food scraps,,https://www.edmonton.ca/programs_services/garbage_waste/curbside-cart-collection,2026-12-28
+vegetable,food scraps,,https://www.edmonton.ca/programs_services/garbage_waste/curbside-cart-collection,2026-12-28
+spoiled food,food scraps,,https://www.edmonton.ca/programs_services/garbage_waste/curbside-cart-collection,2026-12-28
+plate scrapings,food scraps,,https://www.edmonton.ca/programs_services/garbage_waste/curbside-cart-collection,2026-12-28
+greasy pizza box,recycling,"Take out the liner and any food first. A few grease spots are fine",https://www.edmonton.ca/programs_services/garbage_waste/recycling,2026-12-28
+paper coffee cup,recycling,"Empty, clean and dry. Take the lid off and recycle it separately",https://www.edmonton.ca/programs_services/garbage_waste/recycling,2026-12-28
+soft plastic bag,recycling,"Shopping and bread bags count. Empty, clean and dry",https://www.edmonton.ca/programs_services/garbage_waste/recycling,2026-12-28
+broken glass,garbage,Seal it in a box first. Never put it in recycling,https://www.edmonton.ca/programs_services/garbage_waste/curbside-cart-collection,2026-12-28
+batteries,eco station,"All kinds, free to drop off. Tape the ends if you store them first",https://www.edmonton.ca/programs_services/household-hazardous-waste,2026-12-28
+leftover paint,eco station,"Free for residents, in containers up to 20 L",https://www.edmonton.ca/programs_services/household-hazardous-waste,2026-12-28
+cooking oil (small amount),food scraps,Soak it up with a paper towel first,https://www.edmonton.ca/programs_services/garbage_waste/food-scraps,2026-12-28
+cooking oil (up to 1 L),garbage,Seal it in a container first,https://www.edmonton.ca/sites/default/files/public-files/Edmonton-Curbside-Collection-Welcome-Booklet.pdf,2026-12-28
+cooking oil (more than 1 L),eco station,,https://www.edmonton.ca/sites/default/files/public-files/Edmonton-Curbside-Collection-Welcome-Booklet.pdf,2026-12-28
