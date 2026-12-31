@@ -1,0 +1,15 @@
+                     precision    recall  f1-score   support
+
+          Cardboard       0.97      0.90      0.93        69
+      Food Organics       0.89      0.94      0.91        62
+              Glass       0.86      0.89      0.88        63
+              Metal       0.82      0.89      0.85       118
+Miscellaneous Trash       0.84      0.68      0.75        75
+              Paper       0.93      0.88      0.90        75
+            Plastic       0.79      0.86      0.82       138
+      Textile Trash       0.90      0.90      0.90        48
+         Vegetation       0.98      0.94      0.96        65
+
+           accuracy                           0.87       713
+          macro avg       0.89      0.87      0.88       713
+       weighted avg       0.87      0.87      0.87       713
